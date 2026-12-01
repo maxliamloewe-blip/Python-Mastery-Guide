@@ -9,7 +9,7 @@
 
 #( : ) at the of the if statement ( 1 )
 
-#Following actions are positioned under the condition ( 2 )
+#actions are automaticly positionen under the condition ( 2 )
 
 #Adding and, or ( 3 )
 
