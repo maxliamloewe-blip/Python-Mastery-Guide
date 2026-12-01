@@ -3,7 +3,7 @@
 
 # Function:
 
-#Executes an action, if the condition is right
+#Executes an action, if the condition is correct
 
 # Syntax & Execution:
 
@@ -19,7 +19,7 @@
 
 age = int(input("Enter your age: "))
 
-if age => 18:
+if age >= 18:
 
     print("You may enter")
 
@@ -37,8 +37,10 @@ if temperature > 0 and temperature < 30:
 
     print("The temperature is optimal")
 
-if temperature < 0 or temperature > 30:
+if temperature > 0 or temperature < 30:
 
-    print("The weather is not optimal")
+    print("The weather is optimal")
 
-#and proves if all of the conditions are true and or proves if one of the conditions is true.
+#Both print the weather is optimal
+
+#and proves if all conditions are correct while or proves if one condition is correct
