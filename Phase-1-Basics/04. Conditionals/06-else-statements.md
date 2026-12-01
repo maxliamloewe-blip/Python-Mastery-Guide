@@ -3,7 +3,7 @@ else
 
 # Function
 
-The else conditional excutes an action without a condition.Therefore it set as the last statement.
+The else conditional excutes an action without a condition. Therefore it´s set as the last statement.
 
 
 # Syntax & Execution:
