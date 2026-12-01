@@ -49,7 +49,10 @@ print(i[::-1])
 
 name = "Tom Smith"
 
-slice = slice(1)
+slice = slice(1,3)
 
 print(name[slice])
 
+#Prints Tom
+
+#With slice() the first index is 1
