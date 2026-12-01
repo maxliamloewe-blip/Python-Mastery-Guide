@@ -14,3 +14,15 @@
 # Example:
 
 #( 1 ) 
+
+name = "Ben"
+
+print("e" in name)
+
+#True 
+
+#( 2 )
+
+print("b" not in name)
+
+#True
