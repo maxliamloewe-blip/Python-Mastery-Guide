@@ -25,11 +25,13 @@ speed_limit = int(input("How high is the speed limit in km/h: : "))
 
 pace = 0
 
-while pace <= speed_limit:
+while pace < speed_limit:
 
        pace += 1
 
 print(f"The engine can drive up to {pace} km/h")
+
+#Ass for the speed limit and adds 1 to pace till it's raquel to the input
 
       
 
